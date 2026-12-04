@@ -1,0 +1,6 @@
+{
+  "name": "CINEMORA",
+  "description": "All-in-one dark OTT streaming app for Movies, Web Series, Anime, and Korean Dramas with Hindi-language focus and Media3 video playback.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

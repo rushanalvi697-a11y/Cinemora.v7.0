@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="cinemora_black">#FF06060A</color>
+    <color name="cinemora_surface">#FF0E0F16</color>
+    <color name="cinemora_red">#FFE50914</color>
+    <color name="cinemora_purple">#FF8B5CF6</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
